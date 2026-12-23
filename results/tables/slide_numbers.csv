@@ -1,0 +1,11 @@
+level,magnification,correct,total,accuracy,benign_correct,malignant_correct,majority_baseline
+patient,100,68,81,84.0,62.5,93.0,70.4
+patient,200,71,81,87.7,79.2,91.2,70.4
+patient,40,67,81,82.7,66.7,89.5,70.4
+patient,400,73,81,90.1,83.3,93.0,70.4
+patient,all,73,81,90.1,79.2,94.7,70.4
+image,100,1637,2048,79.9,59.8,89.2,68.6
+image,200,1672,1981,84.4,69.8,91.1,68.6
+image,40,1538,1961,78.4,63.5,85.4,68.1
+image,400,1464,1794,81.6,71.9,86.3,67.2
+image,all,6311,7784,81.1,66.1,88.1,68.1

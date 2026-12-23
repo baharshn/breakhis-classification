@@ -1,0 +1,22 @@
+# Dataset (downloaded separately)
+data/
+
+# Debug images
+results/figures/debug/
+
+# Virtual environment
+venv/
+.venv/
+
+# Python bytecode / cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

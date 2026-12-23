@@ -1,0 +1,161 @@
+magnification,fold,model__max_features,model__min_samples_leaf,model,pipeline,features
+40,0,sqrt,15,rf,deconv,all
+40,1,sqrt,5,rf,deconv,all
+40,2,0.5,15,rf,deconv,all
+40,3,sqrt,15,rf,deconv,all
+40,4,0.5,15,rf,deconv,all
+100,0,sqrt,1,rf,deconv,all
+100,1,0.5,5,rf,deconv,all
+100,2,0.5,15,rf,deconv,all
+100,3,0.5,15,rf,deconv,all
+100,4,0.5,5,rf,deconv,all
+200,0,0.5,1,rf,deconv,all
+200,1,0.5,1,rf,deconv,all
+200,2,0.5,5,rf,deconv,all
+200,3,0.5,1,rf,deconv,all
+200,4,0.5,5,rf,deconv,all
+400,0,0.5,15,rf,deconv,all
+400,1,sqrt,15,rf,deconv,all
+400,2,0.5,15,rf,deconv,all
+400,3,0.5,5,rf,deconv,all
+400,4,sqrt,15,rf,deconv,all
+40,0,sqrt,5,rf,deconv,only nuclei
+40,1,0.5,15,rf,deconv,only nuclei
+40,2,0.5,15,rf,deconv,only nuclei
+40,3,0.5,15,rf,deconv,only nuclei
+40,4,0.5,15,rf,deconv,only nuclei
+100,0,sqrt,15,rf,deconv,only nuclei
+100,1,0.5,15,rf,deconv,only nuclei
+100,2,sqrt,15,rf,deconv,only nuclei
+100,3,0.5,15,rf,deconv,only nuclei
+100,4,sqrt,5,rf,deconv,only nuclei
+200,0,sqrt,5,rf,deconv,only nuclei
+200,1,0.5,15,rf,deconv,only nuclei
+200,2,0.5,15,rf,deconv,only nuclei
+200,3,sqrt,15,rf,deconv,only nuclei
+200,4,0.5,15,rf,deconv,only nuclei
+400,0,sqrt,15,rf,deconv,only nuclei
+400,1,sqrt,15,rf,deconv,only nuclei
+400,2,sqrt,15,rf,deconv,only nuclei
+400,3,0.5,15,rf,deconv,only nuclei
+400,4,sqrt,15,rf,deconv,only nuclei
+40,0,sqrt,5,rf,deconv_ws,all
+40,1,sqrt,5,rf,deconv_ws,all
+40,2,0.5,15,rf,deconv_ws,all
+40,3,0.5,15,rf,deconv_ws,all
+40,4,0.5,15,rf,deconv_ws,all
+100,0,sqrt,1,rf,deconv_ws,all
+100,1,0.5,5,rf,deconv_ws,all
+100,2,0.5,15,rf,deconv_ws,all
+100,3,sqrt,15,rf,deconv_ws,all
+100,4,0.5,5,rf,deconv_ws,all
+200,0,0.5,5,rf,deconv_ws,all
+200,1,sqrt,5,rf,deconv_ws,all
+200,2,0.5,15,rf,deconv_ws,all
+200,3,0.5,1,rf,deconv_ws,all
+200,4,0.5,15,rf,deconv_ws,all
+400,0,sqrt,5,rf,deconv_ws,all
+400,1,sqrt,15,rf,deconv_ws,all
+400,2,0.5,15,rf,deconv_ws,all
+400,3,0.5,5,rf,deconv_ws,all
+400,4,sqrt,15,rf,deconv_ws,all
+40,0,0.5,15,rf,deconv_ws,only nuclei
+40,1,0.5,15,rf,deconv_ws,only nuclei
+40,2,sqrt,15,rf,deconv_ws,only nuclei
+40,3,sqrt,15,rf,deconv_ws,only nuclei
+40,4,sqrt,15,rf,deconv_ws,only nuclei
+100,0,sqrt,15,rf,deconv_ws,only nuclei
+100,1,sqrt,15,rf,deconv_ws,only nuclei
+100,2,0.5,15,rf,deconv_ws,only nuclei
+100,3,0.5,15,rf,deconv_ws,only nuclei
+100,4,sqrt,15,rf,deconv_ws,only nuclei
+200,0,sqrt,5,rf,deconv_ws,only nuclei
+200,1,0.5,15,rf,deconv_ws,only nuclei
+200,2,0.5,15,rf,deconv_ws,only nuclei
+200,3,0.5,15,rf,deconv_ws,only nuclei
+200,4,0.5,5,rf,deconv_ws,only nuclei
+400,0,0.5,15,rf,deconv_ws,only nuclei
+400,1,sqrt,15,rf,deconv_ws,only nuclei
+400,2,sqrt,15,rf,deconv_ws,only nuclei
+400,3,sqrt,5,rf,deconv_ws,only nuclei
+400,4,0.5,15,rf,deconv_ws,only nuclei
+40,0,sqrt,5,rf,adaptive,all
+40,1,sqrt,5,rf,adaptive,all
+40,2,sqrt,15,rf,adaptive,all
+40,3,0.5,15,rf,adaptive,all
+40,4,sqrt,15,rf,adaptive,all
+100,0,sqrt,1,rf,adaptive,all
+100,1,0.5,1,rf,adaptive,all
+100,2,0.5,15,rf,adaptive,all
+100,3,0.5,15,rf,adaptive,all
+100,4,0.5,5,rf,adaptive,all
+200,0,0.5,5,rf,adaptive,all
+200,1,0.5,1,rf,adaptive,all
+200,2,0.5,15,rf,adaptive,all
+200,3,0.5,5,rf,adaptive,all
+200,4,sqrt,1,rf,adaptive,all
+400,0,sqrt,5,rf,adaptive,all
+400,1,sqrt,15,rf,adaptive,all
+400,2,0.5,15,rf,adaptive,all
+400,3,0.5,5,rf,adaptive,all
+400,4,sqrt,15,rf,adaptive,all
+40,0,0.5,15,rf,adaptive,only nuclei
+40,1,sqrt,5,rf,adaptive,only nuclei
+40,2,0.5,15,rf,adaptive,only nuclei
+40,3,0.5,5,rf,adaptive,only nuclei
+40,4,sqrt,15,rf,adaptive,only nuclei
+100,0,sqrt,5,rf,adaptive,only nuclei
+100,1,sqrt,15,rf,adaptive,only nuclei
+100,2,0.5,15,rf,adaptive,only nuclei
+100,3,sqrt,5,rf,adaptive,only nuclei
+100,4,0.5,5,rf,adaptive,only nuclei
+200,0,sqrt,5,rf,adaptive,only nuclei
+200,1,0.5,15,rf,adaptive,only nuclei
+200,2,sqrt,5,rf,adaptive,only nuclei
+200,3,sqrt,15,rf,adaptive,only nuclei
+200,4,0.5,5,rf,adaptive,only nuclei
+400,0,sqrt,15,rf,adaptive,only nuclei
+400,1,sqrt,5,rf,adaptive,only nuclei
+400,2,sqrt,15,rf,adaptive,only nuclei
+400,3,0.5,5,rf,adaptive,only nuclei
+400,4,sqrt,15,rf,adaptive,only nuclei
+40,0,0.5,5,rf,adaptive_ws,all
+40,1,sqrt,1,rf,adaptive_ws,all
+40,2,0.5,15,rf,adaptive_ws,all
+40,3,sqrt,5,rf,adaptive_ws,all
+40,4,sqrt,15,rf,adaptive_ws,all
+100,0,sqrt,1,rf,adaptive_ws,all
+100,1,sqrt,5,rf,adaptive_ws,all
+100,2,0.5,15,rf,adaptive_ws,all
+100,3,0.5,15,rf,adaptive_ws,all
+100,4,0.5,1,rf,adaptive_ws,all
+200,0,0.5,1,rf,adaptive_ws,all
+200,1,sqrt,15,rf,adaptive_ws,all
+200,2,0.5,15,rf,adaptive_ws,all
+200,3,0.5,5,rf,adaptive_ws,all
+200,4,sqrt,5,rf,adaptive_ws,all
+400,0,sqrt,5,rf,adaptive_ws,all
+400,1,sqrt,15,rf,adaptive_ws,all
+400,2,0.5,15,rf,adaptive_ws,all
+400,3,0.5,5,rf,adaptive_ws,all
+400,4,sqrt,15,rf,adaptive_ws,all
+40,0,0.5,15,rf,adaptive_ws,only nuclei
+40,1,0.5,5,rf,adaptive_ws,only nuclei
+40,2,0.5,15,rf,adaptive_ws,only nuclei
+40,3,sqrt,15,rf,adaptive_ws,only nuclei
+40,4,0.5,15,rf,adaptive_ws,only nuclei
+100,0,0.5,15,rf,adaptive_ws,only nuclei
+100,1,sqrt,5,rf,adaptive_ws,only nuclei
+100,2,0.5,15,rf,adaptive_ws,only nuclei
+100,3,0.5,5,rf,adaptive_ws,only nuclei
+100,4,sqrt,5,rf,adaptive_ws,only nuclei
+200,0,sqrt,5,rf,adaptive_ws,only nuclei
+200,1,0.5,15,rf,adaptive_ws,only nuclei
+200,2,0.5,15,rf,adaptive_ws,only nuclei
+200,3,0.5,15,rf,adaptive_ws,only nuclei
+200,4,sqrt,15,rf,adaptive_ws,only nuclei
+400,0,0.5,15,rf,adaptive_ws,only nuclei
+400,1,sqrt,15,rf,adaptive_ws,only nuclei
+400,2,sqrt,15,rf,adaptive_ws,only nuclei
+400,3,0.5,5,rf,adaptive_ws,only nuclei
+400,4,0.5,15,rf,adaptive_ws,only nuclei

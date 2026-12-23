@@ -1,0 +1,9 @@
+label,tumor_type,images,patients
+Benign,A,444,4
+Benign,F,1014,10
+Benign,PT,453,3
+Benign,TA,569,7
+Malignant,DC,3451,38
+Malignant,LC,626,5
+Malignant,MC,792,9
+Malignant,PC,560,6

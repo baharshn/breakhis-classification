@@ -1,0 +1,161 @@
+magnification,fold,model__C,model__gamma,model,pipeline,features
+40,0,100.0,0.01,svm,deconv,all
+40,1,100.0,0.001,svm,deconv,all
+40,2,100.0,0.001,svm,deconv,all
+40,3,100.0,0.001,svm,deconv,all
+40,4,1.0,0.001,svm,deconv,all
+100,0,10.0,0.01,svm,deconv,all
+100,1,100.0,0.001,svm,deconv,all
+100,2,10.0,0.001,svm,deconv,all
+100,3,100.0,0.001,svm,deconv,all
+100,4,100.0,0.001,svm,deconv,all
+200,0,100.0,0.001,svm,deconv,all
+200,1,100.0,0.01,svm,deconv,all
+200,2,10.0,0.01,svm,deconv,all
+200,3,100.0,0.001,svm,deconv,all
+200,4,10.0,0.01,svm,deconv,all
+400,0,100.0,0.001,svm,deconv,all
+400,1,1.0,0.001,svm,deconv,all
+400,2,10.0,0.01,svm,deconv,all
+400,3,100.0,0.001,svm,deconv,all
+400,4,0.1,0.01,svm,deconv,all
+40,0,0.1,0.1,svm,deconv,only nuclei
+40,1,10.0,0.1,svm,deconv,only nuclei
+40,2,1.0,0.01,svm,deconv,only nuclei
+40,3,100.0,0.1,svm,deconv,only nuclei
+40,4,0.1,0.01,svm,deconv,only nuclei
+100,0,0.1,0.1,svm,deconv,only nuclei
+100,1,100.0,0.001,svm,deconv,only nuclei
+100,2,0.1,0.1,svm,deconv,only nuclei
+100,3,10.0,0.001,svm,deconv,only nuclei
+100,4,100.0,0.001,svm,deconv,only nuclei
+200,0,10.0,0.01,svm,deconv,only nuclei
+200,1,1.0,0.1,svm,deconv,only nuclei
+200,2,1.0,0.01,svm,deconv,only nuclei
+200,3,100.0,0.01,svm,deconv,only nuclei
+200,4,10.0,0.1,svm,deconv,only nuclei
+400,0,10.0,0.01,svm,deconv,only nuclei
+400,1,1.0,0.01,svm,deconv,only nuclei
+400,2,10.0,0.01,svm,deconv,only nuclei
+400,3,1.0,0.01,svm,deconv,only nuclei
+400,4,10.0,0.01,svm,deconv,only nuclei
+40,0,100.0,0.01,svm,deconv_ws,all
+40,1,100.0,0.01,svm,deconv_ws,all
+40,2,100.0,0.001,svm,deconv_ws,all
+40,3,100.0,0.001,svm,deconv_ws,all
+40,4,100.0,0.001,svm,deconv_ws,all
+100,0,10.0,0.01,svm,deconv_ws,all
+100,1,100.0,0.001,svm,deconv_ws,all
+100,2,10.0,0.001,svm,deconv_ws,all
+100,3,100.0,0.001,svm,deconv_ws,all
+100,4,10.0,0.01,svm,deconv_ws,all
+200,0,100.0,0.001,svm,deconv_ws,all
+200,1,100.0,0.01,svm,deconv_ws,all
+200,2,10.0,0.01,svm,deconv_ws,all
+200,3,100.0,0.01,svm,deconv_ws,all
+200,4,100.0,0.01,svm,deconv_ws,all
+400,0,100.0,0.001,svm,deconv_ws,all
+400,1,10.0,0.01,svm,deconv_ws,all
+400,2,100.0,0.001,svm,deconv_ws,all
+400,3,100.0,0.001,svm,deconv_ws,all
+400,4,10.0,0.001,svm,deconv_ws,all
+40,0,0.1,0.01,svm,deconv_ws,only nuclei
+40,1,1.0,0.1,svm,deconv_ws,only nuclei
+40,2,10.0,0.001,svm,deconv_ws,only nuclei
+40,3,100.0,0.01,svm,deconv_ws,only nuclei
+40,4,1.0,0.01,svm,deconv_ws,only nuclei
+100,0,1.0,0.1,svm,deconv_ws,only nuclei
+100,1,100.0,0.001,svm,deconv_ws,only nuclei
+100,2,100.0,0.001,svm,deconv_ws,only nuclei
+100,3,100.0,0.001,svm,deconv_ws,only nuclei
+100,4,10.0,0.01,svm,deconv_ws,only nuclei
+200,0,1.0,0.1,svm,deconv_ws,only nuclei
+200,1,1.0,0.1,svm,deconv_ws,only nuclei
+200,2,10.0,0.1,svm,deconv_ws,only nuclei
+200,3,1.0,0.1,svm,deconv_ws,only nuclei
+200,4,1.0,0.1,svm,deconv_ws,only nuclei
+400,0,10.0,0.01,svm,deconv_ws,only nuclei
+400,1,1.0,0.01,svm,deconv_ws,only nuclei
+400,2,100.0,0.001,svm,deconv_ws,only nuclei
+400,3,100.0,0.01,svm,deconv_ws,only nuclei
+400,4,1.0,0.01,svm,deconv_ws,only nuclei
+40,0,100.0,0.001,svm,adaptive,all
+40,1,100.0,0.001,svm,adaptive,all
+40,2,10.0,0.01,svm,adaptive,all
+40,3,10.0,0.01,svm,adaptive,all
+40,4,1.0,0.001,svm,adaptive,all
+100,0,100.0,0.01,svm,adaptive,all
+100,1,100.0,0.01,svm,adaptive,all
+100,2,10.0,0.001,svm,adaptive,all
+100,3,100.0,0.001,svm,adaptive,all
+100,4,10.0,0.01,svm,adaptive,all
+200,0,100.0,0.001,svm,adaptive,all
+200,1,10.0,0.01,svm,adaptive,all
+200,2,10.0,0.01,svm,adaptive,all
+200,3,100.0,0.001,svm,adaptive,all
+200,4,100.0,0.001,svm,adaptive,all
+400,0,10.0,0.001,svm,adaptive,all
+400,1,100.0,0.001,svm,adaptive,all
+400,2,100.0,0.001,svm,adaptive,all
+400,3,100.0,0.001,svm,adaptive,all
+400,4,0.1,0.01,svm,adaptive,all
+40,0,10.0,0.001,svm,adaptive,only nuclei
+40,1,100.0,0.01,svm,adaptive,only nuclei
+40,2,10.0,0.001,svm,adaptive,only nuclei
+40,3,100.0,0.1,svm,adaptive,only nuclei
+40,4,100.0,0.01,svm,adaptive,only nuclei
+100,0,1.0,0.1,svm,adaptive,only nuclei
+100,1,100.0,0.01,svm,adaptive,only nuclei
+100,2,1.0,0.01,svm,adaptive,only nuclei
+100,3,100.0,0.01,svm,adaptive,only nuclei
+100,4,100.0,0.01,svm,adaptive,only nuclei
+200,0,10.0,0.01,svm,adaptive,only nuclei
+200,1,1.0,0.1,svm,adaptive,only nuclei
+200,2,100.0,0.1,svm,adaptive,only nuclei
+200,3,100.0,0.01,svm,adaptive,only nuclei
+200,4,10.0,0.01,svm,adaptive,only nuclei
+400,0,100.0,0.01,svm,adaptive,only nuclei
+400,1,10.0,0.001,svm,adaptive,only nuclei
+400,2,100.0,0.001,svm,adaptive,only nuclei
+400,3,100.0,0.001,svm,adaptive,only nuclei
+400,4,100.0,0.001,svm,adaptive,only nuclei
+40,0,100.0,0.001,svm,adaptive_ws,all
+40,1,100.0,0.01,svm,adaptive_ws,all
+40,2,100.0,0.001,svm,adaptive_ws,all
+40,3,100.0,0.001,svm,adaptive_ws,all
+40,4,10.0,0.001,svm,adaptive_ws,all
+100,0,100.0,0.01,svm,adaptive_ws,all
+100,1,100.0,0.01,svm,adaptive_ws,all
+100,2,100.0,0.001,svm,adaptive_ws,all
+100,3,100.0,0.001,svm,adaptive_ws,all
+100,4,10.0,0.01,svm,adaptive_ws,all
+200,0,100.0,0.001,svm,adaptive_ws,all
+200,1,10.0,0.01,svm,adaptive_ws,all
+200,2,10.0,0.01,svm,adaptive_ws,all
+200,3,100.0,0.001,svm,adaptive_ws,all
+200,4,10.0,0.01,svm,adaptive_ws,all
+400,0,100.0,0.001,svm,adaptive_ws,all
+400,1,100.0,0.001,svm,adaptive_ws,all
+400,2,100.0,0.001,svm,adaptive_ws,all
+400,3,100.0,0.001,svm,adaptive_ws,all
+400,4,10.0,0.001,svm,adaptive_ws,all
+40,0,100.0,0.001,svm,adaptive_ws,only nuclei
+40,1,100.0,0.001,svm,adaptive_ws,only nuclei
+40,2,10.0,0.001,svm,adaptive_ws,only nuclei
+40,3,100.0,0.01,svm,adaptive_ws,only nuclei
+40,4,100.0,0.01,svm,adaptive_ws,only nuclei
+100,0,1.0,0.1,svm,adaptive_ws,only nuclei
+100,1,1.0,0.1,svm,adaptive_ws,only nuclei
+100,2,10.0,0.01,svm,adaptive_ws,only nuclei
+100,3,100.0,0.01,svm,adaptive_ws,only nuclei
+100,4,100.0,0.001,svm,adaptive_ws,only nuclei
+200,0,1.0,0.01,svm,adaptive_ws,only nuclei
+200,1,1.0,0.1,svm,adaptive_ws,only nuclei
+200,2,100.0,0.1,svm,adaptive_ws,only nuclei
+200,3,100.0,0.001,svm,adaptive_ws,only nuclei
+200,4,100.0,0.001,svm,adaptive_ws,only nuclei
+400,0,100.0,0.01,svm,adaptive_ws,only nuclei
+400,1,0.1,0.01,svm,adaptive_ws,only nuclei
+400,2,100.0,0.001,svm,adaptive_ws,only nuclei
+400,3,0.1,0.1,svm,adaptive_ws,only nuclei
+400,4,1.0,0.001,svm,adaptive_ws,only nuclei

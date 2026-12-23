@@ -1,0 +1,5 @@
+config,low,high,effective_levels_full_range,effective_levels,without_fold_0,without_fold_1,without_fold_2,without_fold_3,without_fold_4
+raw,41,179,15.21,26.35,41-182,42-181,41-182,42-176,41-177
+reinhard,47,152,11.61,26.3,47-153,46-150,47-153,48-153,46-152
+deconv,1,177,16.61,23.21,0-182,0-174,0-184,2-175,1-172
+reinhard_deconv,16,144,12.37,23.27,16-146,16-140,18-145,17-146,16-145

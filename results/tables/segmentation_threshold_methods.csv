@@ -1,0 +1,13 @@
+config,method,mean,std
+raw,otsu,0.4776,0.1691
+raw,tissue_otsu,0.2434,0.1372
+raw,otsu_3class,0.2392,0.1145
+reinhard,otsu,0.4706,0.1688
+reinhard,tissue_otsu,0.2428,0.1222
+reinhard,otsu_3class,0.2324,0.1109
+deconv,otsu,0.2527,0.1294
+deconv,tissue_otsu,0.1649,0.0942
+deconv,otsu_3class,0.1113,0.064
+reinhard_deconv,otsu,0.28,0.1386
+reinhard_deconv,tissue_otsu,0.1704,0.0958
+reinhard_deconv,otsu_3class,0.1148,0.0665

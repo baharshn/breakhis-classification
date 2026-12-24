@@ -2,7 +2,7 @@
 
 CENG471 Introduction to Image Processing, Term Project, 2026–2027 Fall
 Bahar Şahin, 22118080018 (individual project)  
-Repository: <https://github.com/baharshn/breakhis-classification>, submitted version: tag `v1.1`
+Repository: <https://github.com/baharshn/breakhis-classification>, submitted version: tag `v1.2`
 
 The program classifies H&E-stained breast tumor images as benign or malignant with classical image
 processing, without deep learning. Steps: color deconvolution, tissue mask, Otsu threshold,

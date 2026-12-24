@@ -1,7 +1,8 @@
 # BreakHis Histopathology Classification
 
 CENG471 Introduction to Image Processing, Term Project, 2026–2027 Fall
-Bahar Şahin, 22118080018 (individual project)
+Bahar Şahin, 22118080018 (individual project)  
+Repository: <https://github.com/baharshn/breakhis-classification>, submitted version: tag `v1.0`
 
 The program classifies H&E-stained breast tumor images as benign or malignant with classical image
 processing, without deep learning. Steps: color deconvolution, tissue mask, Otsu threshold,
@@ -120,7 +121,7 @@ Tables are written to `results/tables/`, figures to `results/figures/`.
 | `tests/` | comparison with library functions and synthetic images |
 | `docs/equations.md` | equations and their symbols |
 | `app.py` | live demo (Streamlit) |
-| `report/` | project report (PDF, Word) and presentation slides (PDF) |
+| `report/` | project report (PDF, Word) and presentation slides (PowerPoint) |
 
 ## Design decisions
 
